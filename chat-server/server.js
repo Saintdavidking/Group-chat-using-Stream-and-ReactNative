@@ -7,8 +7,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-const STREAM_API_KEY = "cpw9temd7bk8";
-const STREAM_API_SECRET = "h7sa5fssx2kz7g37scm8sg4eemttmrxya3pnrgk5knstw7rg4tb2zxzud6pu2j47";
+const STREAM_API_KEY = "Your_API_key";
+const STREAM_API_SECRET = "Your_Stream_secret";
 
 const ADMIN_ID = "system_admin";
 const client = StreamChat.getInstance(STREAM_API_KEY, STREAM_API_SECRET);
